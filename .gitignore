@@ -17,3 +17,8 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+/storage/framework/cache/*
+/storage/framework/sessions/*
+git add .
+git commit -m "Upload project website sekolah"
+git push -u origin main
